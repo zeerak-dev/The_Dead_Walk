@@ -151,7 +151,7 @@ This project is available for educational purposes.
 
 ## 👤 Author
 
-Your Name - [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+Syed Ali Zerak - [My GitHub Profile](https://github.com/zeerak-dev)
 
 ## 🙏 Acknowledgments
 
